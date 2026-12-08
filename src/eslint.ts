@@ -96,6 +96,10 @@ export const eslintConfig: Linter.Config[] = defineConfig([
         'error',
         { assertionStyle: 'never' },
       ],
+      '@typescript-eslint/no-empty-object-type': [
+        'error',
+        { allowInterfaces: 'with-single-extends' },
+      ],
       '@stylistic/padding-line-between-statements': [
         'error',
         {
