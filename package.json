@@ -1,6 +1,6 @@
 {
   "name": "@miskoune/config",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Reusable ESLint and Prettier configuration for TypeScript and React projects.",
   "type": "module",
   "main": "./dist/index.js",
